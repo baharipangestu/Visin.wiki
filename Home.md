@@ -26,19 +26,26 @@ Mengambil file JSON pada github  lalu download file tersebut dalam bentuk zib ke
 ![10](https://user-images.githubusercontent.com/43957773/79943544-563b3080-8493-11ea-9412-0887bc345b0d.png)
 
 Setelah itu mengupdate file Visin.php yang berada dalam controller seperti dibawah ini
- gambar
+ ![11](https://user-images.githubusercontent.com/43957773/79943781-05780780-8494-11ea-819e-884a38c3cd3b.png)
+
 Setelah itu buka browser dan akan muncul tampilan seperti dibawah 
- gambar
+![12](https://user-images.githubusercontent.com/43957773/79943784-06109e00-8494-11ea-92e3-4066951b62d9.png)
+
 Lalu mengkonversikan data JSON menjadi Array PHP. Mengupdate Visin.php seperti gambar dibawah
- gambar
+![13](https://user-images.githubusercontent.com/43957773/79943802-11fc6000-8494-11ea-9887-b0d9908c00f1.png)
+
 Menentukan layout visualisasi, mengupdate file visin.php seperti gambar dibawah
- gambar
+![14](https://user-images.githubusercontent.com/43957773/79943807-16287d80-8494-11ea-81d2-7e09c2141bdb.png)
+
 Memvisualkan dengan google charts. Pada file controller/Visin.php seperti gambar dibawah
- gambar
+ ![15](https://user-images.githubusercontent.com/43957773/79943812-17f24100-8494-11ea-9408-f81d847825d5.png)
+
 selanjutnya pada file view-visin.php seperti digambar
- gambbra
+![16](https://user-images.githubusercontent.com/43957773/79943815-19236e00-8494-11ea-85f5-52b2ce5da07e.png)
+
 ketika dijalankan di browser akan muncul gambar seperti dibawah 
- gambar
+![17](https://user-images.githubusercontent.com/43957773/79943819-1de82200-8494-11ea-8a0b-7455ec51badc.png)
+
 -	Penjualan berdasarkan sales, mengupdate file Visin.php pada controller seperti gambar dibawah
  gambar
 Kemudian file visin.php yang berada pada view seperti dibawah
