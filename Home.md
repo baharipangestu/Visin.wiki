@@ -46,27 +46,37 @@ selanjutnya pada file view-visin.php seperti digambar
 ketika dijalankan di browser akan muncul gambar seperti dibawah 
 ![17](https://user-images.githubusercontent.com/43957773/79943819-1de82200-8494-11ea-8a0b-7455ec51badc.png)
 
--	Penjualan berdasarkan sales, mengupdate file Visin.php pada controller seperti gambar dibawah
- gambar
+Penjualan berdasarkan sales, mengupdate file Visin.php pada controller seperti gambar dibawah
+![18](https://user-images.githubusercontent.com/43957773/79944122-f6458980-8494-11ea-97a6-e31dd9a7fbc6.png)
+
 Kemudian file visin.php yang berada pada view seperti dibawah
- gambar
+![19](https://user-images.githubusercontent.com/43957773/79944125-f80f4d00-8494-11ea-9545-668f99fce4c2.png)
+
 Lalu hasilnya seperti digambar
- gambar
+![20](https://user-images.githubusercontent.com/43957773/79944127-f8a7e380-8494-11ea-8d5b-b38aab73f601.png)
+
 Data penjualan berdasarkan produk. Mengupdate file Visin.php yang berada pada controller seperti gambar dibawah
- gambar
+![21](https://user-images.githubusercontent.com/43957773/79944133-fa71a700-8494-11ea-9660-962991ff5944.png)
+
 Lalu file visin.php yang ada di views
- gamba
+![22](https://user-images.githubusercontent.com/43957773/79944138-fba2d400-8494-11ea-99be-233f57f52456.png)
+
 Hasilnya seperti gambar dibawah
- gambar
--	Data penjualan berdasarkan bulan ditahun tertentu, mengupdate file Visin.php pada controller
- gamvar
+![23](https://user-images.githubusercontent.com/43957773/79944141-fcd40100-8494-11ea-8f3d-250c50ae3aa3.png)
+
+Data penjualan berdasarkan bulan ditahun tertentu, mengupdate file Visin.php pada controller
+![24](https://user-images.githubusercontent.com/43957773/79944147-02314b80-8495-11ea-8582-232db47f64fe.png)
+
 Dan update file visin.php pada views
- gamabr
+![25](https://user-images.githubusercontent.com/43957773/79944150-03627880-8495-11ea-9292-9378a7cada10.png)
+
 Hasilnya seperti gambar dibawah
-gamab
+![26](https://user-images.githubusercontent.com/43957773/79944153-03fb0f00-8495-11ea-8709-db51892e3a13.png)
+
+Hasil akhir seperti pada gambar dibawah ini
+![27](https://user-images.githubusercontent.com/43957773/79944161-08bfc300-8495-11ea-8126-6ddb52b13575.png)
+
   
-Hasil akhir
- gambar
  
 
 
