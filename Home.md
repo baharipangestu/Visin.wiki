@@ -75,6 +75,8 @@ Hasilnya seperti gambar dibawah
 
 Hasil akhir seperti pada gambar dibawah ini
 ![27](https://user-images.githubusercontent.com/43957773/79944161-08bfc300-8495-11ea-8126-6ddb52b13575.png)
+![28](https://user-images.githubusercontent.com/43957773/79944364-8be11900-8495-11ea-9fd4-dbe0243852e9.png)
+
 
   
  
